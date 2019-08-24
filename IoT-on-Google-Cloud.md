@@ -7,8 +7,7 @@ Welcome to the iotoncloud wiki!
 * ## Workshop Introduction 
 
 * ## Prerequisite 
-    If you are not familiar with Google Cloud Platform ,Its recommended to complete [GCP Essentials] . 
- (https://google.qwiklabs.com/quests/23) before beginning.
+     If you are not familiar with Google Cloud Platform ,Its recommended to complete [GCP Essentials](https://google.qwiklabs.com/quests/23) before beginning.
 
 * ## Introduction to IoT in Google Cloud
 
