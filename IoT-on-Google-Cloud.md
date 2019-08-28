@@ -5,6 +5,9 @@ Welcome to the iotoncloud wiki!
 
 
 * ## Workshop Introduction 
+     [BDX Intro and Workshop Intro Slides](https://drive.google.com/open?id=1SEXwNeO9GUDWPkwx7Y4mWQCjAz2D8IZt4QfJz2D6Eo)   
+     [IoT at a Glance Slides](https://drive.google.com/open?id=1s7BFxoFTXeTYXtnGVqziln36vmjd019pKhLZC-S5a_w) 
+  
 
 * ## Prerequisite 
      If you are not familiar with Google Cloud Platform ,Its recommended to complete [GCP Essentials](https://google.qwiklabs.com/quests/23) before beginning.
