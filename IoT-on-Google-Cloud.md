@@ -22,15 +22,24 @@ Welcome to the iotoncloud wiki!
     4. Concepts QuickDive: Lab 4: Streaming IoT Kafka to Google Cloud Pub/Sub
 
 
-* ## Want to Learn More - 
-     To Read - 
-  1. [Quick Way to set up IoT solution in Google Cloud](https://cloud.google.com/blog/products/iot-devices/quick-and-easy-way-set-end-end-iot-solution-google-cloud-platform) 
-2. 
+* ## Want to Learn More 
+     ### To Read 
+     1. [Quick Way to set up IoT solution in Google Cloud](https://cloud.google.com/blog/products/iot-devices/quick-and-easy-way-set-end-end-iot-solution-google-cloud-platform) 
+    2.[Google IoT Solutions](https://developers.google.com/iot/)
+   
+    ###  To Watch 
+     1. [An Overview of IoT Core (Google I/O'18)](https://www.youtube.com/watch?v=r_4BVf2x2Yo&feature=youtu.be) 
+     2. [IoT Core Technical Deep Dive](https://www.youtube.com/watch?v=7kcDL5BDe0s) 
+     3. [How Cloud IoT is helping Industrial IoT at scale](https://www.youtube.com/watch?v=ZopbQQ0ddoI)
+     4. [Architecting an IoT Solution](https://www.leverege.com/architect-your-iot-solution-with-gcp-and-lora-webinar)
+  
+   ### To Hands on
+     1. [GCP IoT Tutorials](https://cloud.google.com/docs/tutorials#iot) 
+     2. [Cloud IoT using RasberryPi](https://medium.com/google-cloud/cloud-iot-step-by-step-connecting-raspberry-pi-python-2f27a2893ab5)
+    3. [Check Weather using IoT core](https://www.freecodecamp.org/news/gcp-cloudiotcore-esp32-mongooseos-1st-5c88d8134ac7/)
 
-
-  To Watch - 
-  1. [An Overview of IoT Core (Google I/O'18)](https://www.youtube.com/watch?v=r_4BVf2x2Yo&feature=youtu.be) 
-  2. [IoT Core Technical Deep Dive](https://www.youtube.com/watch?v=7kcDL5BDe0s) 
-  3. [How Cloud IoT is helping Industrial IoT at scale](https://www.youtube.com/watch?v=ZopbQQ0ddoI)
-
-GCP IoT Customer Success Stories 
+  ## GCP IoT Use Cases
+   1. [Predictive Maintenance](https://cloud.google.com/customers/oden-technologies/) 
+   2. [Logistics and Supply Chain Management](https://enterprise.google.com/maps/customers/vagabond.html) 
+   3. [Smart Cities and Buildings](https://cloud.google.com/customers/smart-parking/) 
+ 
