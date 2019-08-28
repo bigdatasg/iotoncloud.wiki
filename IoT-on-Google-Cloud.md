@@ -41,7 +41,7 @@ Welcome to the iotoncloud wiki!
      2. [Cloud IoT using RasberryPi](https://medium.com/google-cloud/cloud-iot-step-by-step-connecting-raspberry-pi-python-2f27a2893ab5)
     3. [Check Weather using IoT core](https://www.freecodecamp.org/news/gcp-cloudiotcore-esp32-mongooseos-1st-5c88d8134ac7/)
 
-  ## GCP IoT Use Cases
+ * ## GCP IoT Use Cases
    1. [Predictive Maintenance](https://cloud.google.com/customers/oden-technologies/) 
    2. [Logistics and Supply Chain Management](https://enterprise.google.com/maps/customers/vagabond.html) 
    3. [Smart Cities and Buildings](https://cloud.google.com/customers/smart-parking/) 
