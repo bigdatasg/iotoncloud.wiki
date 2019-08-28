@@ -23,4 +23,14 @@ Welcome to the iotoncloud wiki!
 
 
 * ## Want to Learn More - 
+     To Read - 
+  1. [Quick Way to set up IoT solution in Google Cloud](https://cloud.google.com/blog/products/iot-devices/quick-and-easy-way-set-end-end-iot-solution-google-cloud-platform) 
+2. 
 
+
+  To Watch - 
+  1. [An Overview of IoT Core (Google I/O'18)](https://www.youtube.com/watch?v=r_4BVf2x2Yo&feature=youtu.be) 
+  2. [IoT Core Technical Deep Dive](https://www.youtube.com/watch?v=7kcDL5BDe0s) 
+  3. [How Cloud IoT is helping Industrial IoT at scale](https://www.youtube.com/watch?v=ZopbQQ0ddoI)
+
+GCP IoT Customer Success Stories 
