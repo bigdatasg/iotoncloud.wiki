@@ -41,6 +41,11 @@ Welcome to the iotoncloud wiki!
      1. [GCP IoT Tutorials](https://cloud.google.com/docs/tutorials#iot) 
      2. [Cloud IoT using RasberryPi](https://medium.com/google-cloud/cloud-iot-step-by-step-connecting-raspberry-pi-python-2f27a2893ab5)
     3. [Check Weather using IoT core](https://www.freecodecamp.org/news/gcp-cloudiotcore-esp32-mongooseos-1st-5c88d8134ac7/)
+     
+   ### Courses   
+       [Industrial IoT on Google Cloud Platform](https://www.coursera.org/learn/iiot-google-cloud-platform)
+
+
 
  * ## GCP IoT Use Cases
    1. [Predictive Maintenance](https://cloud.google.com/customers/oden-technologies/) 
