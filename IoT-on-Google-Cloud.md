@@ -35,6 +35,7 @@ Welcome to the iotoncloud wiki!
      2. [IoT Core Technical Deep Dive](https://www.youtube.com/watch?v=7kcDL5BDe0s) 
      3. [How Cloud IoT is helping Industrial IoT at scale](https://www.youtube.com/watch?v=ZopbQQ0ddoI)
      4. [Architecting an IoT Solution](https://www.leverege.com/architect-your-iot-solution-with-gcp-and-lora-webinar)
+     5. [Visualize IoT data using Google Data Studio](https://www.coursera.org/lecture/iiot-google-cloud-platform/connect-to-your-data-WeKfr)
   
    ### To Hands on
      1. [GCP IoT Tutorials](https://cloud.google.com/docs/tutorials#iot) 
