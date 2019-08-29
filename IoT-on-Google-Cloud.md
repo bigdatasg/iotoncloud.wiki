@@ -19,10 +19,10 @@ Welcome to the iotoncloud wiki!
 
 
 * ## Workshop Labs 
-    1. Concepts QuickDive: Lab 1: Streaming IoT Data to Google Cloud Storage  
-    2. Concepts QuickDive: Lab 2 : Building an IoT Analytics Pipeline on Google Cloud Platform 
-    3. Concepts QuickDive: Lab 3: A Tour of Cloud IoT Core 
-    4. Concepts QuickDive: Lab 4: Streaming IoT Kafka to Google Cloud Pub/Sub
+    1. [Concepts QuickDive: Lab 1: Streaming IoT Data to Google Cloud Storage ](https://drive.google.com/open?id=1wsnJX7zEmui7Vngp9mGWd5a241Ja2D6dMK-PmN-iXeA) 
+    2. [Concepts QuickDive: Lab 2 : Building an IoT Analytics Pipeline on Google Cloud Platform](https://drive.google.com/open?id=1SUzLFemFCJoxlVmuY3FSm9EU1G6gCBw-d01nVLYpCyM) 
+    3. [Concepts QuickDive: Lab 3: A Tour of Cloud IoT Core](https://drive.google.com/open?id=1GrbstmMxLQLep1Mn71z8QmVS8tUQjvElKHPDvrUmtmk)
+    4. [https://docs.google.com/presentation/d/1272hU7mj7jadrCQm8UQMzMSAL75pT-iwRWmvC04m_QQ/edit?usp=sharing](https://drive.google.com/open?id=1272hU7mj7jadrCQm8UQMzMSAL75pT-iwRWmvC04m_QQ)
 
 
 * ## Want to Learn More 
