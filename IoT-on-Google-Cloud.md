@@ -5,7 +5,7 @@ Welcome to the iotoncloud wiki!
 
 
 * ## Workshop Introduction 
-     [BDX Intro and Workshop Intro Slides](https://drive.google.com/open?id=1SEXwNeO9GUDWPkwx7Y4mWQCjAz2D8IZt4QfJz2D6Eo)   
+     [BDX Intro and Workshop Intro Slides](https://drive.google.com/open?id=1SEXwNeO9GUDWPkwx7Y4mW-QCjAz2D8IZt4QfJz2D6Eo)   
      [IoT at a Glance Slides](https://drive.google.com/open?id=1s7BFxoFTXeTYXtnGVqziln36vmjd019pKhLZC-S5a_w) 
   
 
